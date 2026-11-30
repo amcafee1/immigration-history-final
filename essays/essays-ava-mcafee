@@ -21,9 +21,9 @@ summary: Louise Nazar recalls her story of growing up durning World War II and h
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: images/bird-image.jpg
-lead-image-alt: "Short description of the image for screen readers"
-lead-image-caption: "Picture of a bird."
+lead-image: <img width="791" height="772" alt="Us-luftbild_1945_wuerzburg_stadtmitte_no 7065" src="https://github.com/user-attachments/assets/3ba97205-0025-4d1e-a3b6-1a6b31202b23" />
+lead-image-alt: "Würzburg Germany during World War II, the place where Louise Nazar grew up."
+lead-image-caption: "Würzburg Germany"
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
